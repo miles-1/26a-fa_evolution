@@ -1780,12 +1780,12 @@
       [
         "Read first half of Ch. 17",
         "Read chapter intro",
-        "Read 17.1 (skim subsection \"Self-Replication\")",
-        "Read 17.2 (skim subsection \"From Simple Inorganics to the Building Blocks of Life\")"
+        "Read 17.1 (skip subsection \"Self-Replication\")",
+        "Read 17.2 (skip subsection \"From Simple Inorganics...\")"
       ]
     ],
     "learning_objectives": [
-      "Order key events in the *early history of Earth and life* on a timeline (formation of Earth, heavy bombardment, earliest evidence of life, oxygen atmosphere, Cambrian explosion).",
+      "State the time of occurrence for important events in *early history of Earth and life* (formation of Earth: 4.5 byo, heavy bombardment: 4 byo, earliest evidence of life: 3.7 byo, oxygen atmosphere, Cambrian explosion).",
       "\\* Distinguish between *IDA* (initial Darwinian ancestor) and *LUCA* (last universal common ancestor).",
       "\\* Explain the *chicken-and-egg problem* of DNA and proteins, how *ribozymes* resolve it, and how this forms the basis of the *RNA World hypothesis*.",
       "\\* State the book's working *definition of life* (forms populations capable of evolving by natural selection), and explain how an RNA molecule can have both a genotype and a phenotype.",
@@ -1793,7 +1793,7 @@
       "\\* Describe how the *experimental evolution of ribozymes* meets Darwin's conditions for evolution by natural selection, and why a self-replicating RNA is the key missing piece.",
       "\\* Describe the *Oparin-Haldane model* (three steps) and the *Miller-Urey experiment*, including why its assumed early atmosphere is now doubted.",
       "\\* Explain how the *Murchison meteorite* shows that organic building blocks can form without life (racemic amino acids), and define the *panspermia hypothesis*.",
-      "\\* Describe how *clay* can help assemble polymers, and the evidence for the earliest life on Earth (3.7 billion-year-old rocks from Isua, Greenland)."
+      "\\* Describe the evidence for the *earliest life on Earth* (3.7 billion-year-old rocks from Isua, Greenland)."
     ]
   },
   "12/4": [
