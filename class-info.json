@@ -1785,7 +1785,7 @@
       ]
     ],
     "learning_objectives": [
-      "State the time of occurrence for important events in *early history of Earth and life* (formation of Earth: 4.5 byo, heavy bombardment: 4 byo, earliest evidence of life: 3.7 byo, oxygen atmosphere, Cambrian explosion).",
+      "State the time of occurrence for important events in *early history of Earth and life*, specifically: formation of Earth (4.5 byo), heavy bombardment ends (4 byo), earliest evidence of life (3.7 byo), oxygen atmosphere (2.5 byo), Cambrian explosion (540 mya).",
       "\\* Distinguish between *IDA* (initial Darwinian ancestor) and *LUCA* (last universal common ancestor).",
       "\\* Explain the *chicken-and-egg problem* of DNA and proteins, how *ribozymes* resolve it, and how this forms the basis of the *RNA World hypothesis*.",
       "\\* State the book's working *definition of life* (forms populations capable of evolving by natural selection), and explain how an RNA molecule can have both a genotype and a phenotype.",
@@ -1809,11 +1809,11 @@
         [
           "Read rest of Ch. 17",
           "Read 17.3 (but skim subsection \"Our Picture of the Tree of Life...\" and skip subsection \"The Latest Possible Date...\")",
-          "Read 17.4 intro and subsections \"The Universal Gene-Exchange Pool Hypothesis\" and \"The Ring-of-Life Hypothesis\" (skip the last two subsections)"
+          "Read 17.4 (only read intro and subsections \"The Universal Gene-Exchange Pool Hypothesis\" and \"The Ring-of-Life Hypothesis\", skip the last two subsections)"
         ],
         [
-          "Read one section of Ch. 18",
-          "Read 18.4 (but skip sub-subsection \"Where Is the Problem Most Acute?\")"
+          "Read parts of one section of Ch. 18",
+          "Read 18.4 (only read intro & \"Cretaceous-Paleogene...\")"
         ]
       ],
       "learning_objectives": [
@@ -1823,9 +1823,8 @@
         "\\* Describe what LUCA was likely like (DNA, protein enzymes, translation machinery; \"rather like a modern bacterium\").",
         "\\* Explain how *horizontal gene transfer* causes different genes to produce different trees of life, and why LUCA may have been a community rather than a single species.",
         "\\* Describe the *universal gene-exchange pool* (incl. the Darwinian threshold) and *ring-of-life* hypotheses.",
-        "\\* Define *mass extinction*, distinguish it from *background extinction*, and name the Big Five mass extinctions.",
-        "\\* Describe the evidence for an asteroid impact at the *K-Pg boundary* (iridium, shocked quartz, microtektites, Chicxulub crater) and the likely killing mechanisms.",
-        "\\* Describe the *Permian-Triassic extinction* (the largest; Siberian Traps) and the evidence that a *sixth mass extinction* is underway."
+        "\\* Define *mass extinction* and distinguish it from *background extinction*.",
+        "\\* Describe the evidence for an asteroid impact at the *K-Pg boundary* (iridium, shocked quartz, microtektites, Chicxulub crater) and the likely killing mechanisms."
       ]
     }
   ],
