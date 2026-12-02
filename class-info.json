@@ -1794,6 +1794,38 @@
       "\\* Describe the *Oparin-Haldane model* (three steps) and the *Miller-Urey experiment*, including why its assumed early atmosphere is now doubted.",
       "\\* Explain how the *Murchison meteorite* shows that organic building blocks can form without life (racemic amino acids), and define the *panspermia hypothesis*.",
       "\\* Describe the evidence for the *earliest life on Earth* (3.7 billion-year-old rocks from Isua, Greenland)."
+    ],
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "body": "The discovery of ribozymes supports the RNA World hypothesis. Why?",
+        "options": [
+          "RNA can store information like DNA (a genotype) and catalyze reactions like proteins (a phenotype).",
+          "RNA is more chemically stable than DNA, so it is a better long-term store of genetic information.",
+          "RNA can be made from amino acids without any enzymes, so it must have formed before proteins.",
+          "RNA is found in all viruses but not in cells, so it must be older than cellular life."
+        ]
+      },
+      {
+        "type": "multiple_choice",
+        "body": "In Stanley Miller's 1953 experiment, which produced amino acids from simple chemicals, what gases (and energy source) were used to simulate the early atmosphere?",
+        "options": [
+          "Carbon dioxide and nitrogen, with sunlight as the energy source",
+          "Methane, ammonia, and hydrogen, with electric sparks as the energy source",
+          "Oxygen and nitrogen, with heat from hydrothermal vents as the energy source",
+          "Hydrogen cyanide and formaldehyde, with ultraviolet light as the energy source"
+        ]
+      },
+      {
+        "type": "multiple_choice",
+        "body": "Amino acids were found inside the Murchison meteorite. Why could they not be explained by contamination from life on Earth?",
+        "options": [
+          "They were all L-amino acids, which are only produced by living organisms.",
+          "They were found only on the meteorite's surface, where contamination is unlikely.",
+          "They included amino acids never found on Earth, so they could not be contaminants.",
+          "They were racemic (roughly equal D- and L-forms), while amino acids made by life are almost all L-forms."
+        ]
+      }
     ]
   },
   "12/4": [
